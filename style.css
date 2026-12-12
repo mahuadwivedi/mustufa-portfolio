@@ -269,7 +269,7 @@ h3 {
   display: block;
   margin-bottom: 18px;
   color: var(--white);
-  font-size: clamp(2.5rem, 4.4vw, 4.45rem);
+  font-size: 35px;
   line-height: 0.98;
   letter-spacing: 0;
 }
