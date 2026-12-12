@@ -249,7 +249,7 @@ h3 {
 .metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  max-width: var(--page-max);
+  max-width: 100px;
   margin: 0 auto;
   background: var(--ink);
   border-bottom: 1px solid var(--soft);
