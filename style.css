@@ -248,7 +248,7 @@ h3 {
 
 .metrics {
   display: grid;
-  grid-template-columns: repeat(4, 150px);
+  grid-template-columns: repeat(4, 250px);
   max-width: 100px;
   margin: 0 auto;
   background: var(--ink);
